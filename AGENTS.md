@@ -53,9 +53,8 @@ dotnet test NewsDialog.Avalonia.slnx -c Debug
 
 ## ドメイン移行（2026-07 開始・期限 2027/05/31）
 
-屋号を **Kagayoi** に統一したため、配信ドメインを `nephilim.jp` から `kagayoi.com` へ移行中。方針の全体像と不可逆ガードは、ユーザーグローバルの `AGENTS.md`「事業固有の不可逆ガード」を参照する。
+屋号を **Kagayoi** に統一したため、配信ドメインを `nephilim.jp` から `kagayoi.com` へ移行した。方針の全体像と不可逆ガードは、ユーザーグローバルの `AGENTS.md`「事業固有の不可逆ガード」を参照する。
 
-- **旧ドメイン `nephilim.jp` はレジストラで廃止申請済みで 2027/05/31 に失効する**（延長しない）。それまでに出荷済みバイナリを新ドメインへ移行しきる。
-- 旧ホストの Worker route / custom domain は**期限まで消さない**。消すと出荷済みアプリの自動更新が止まる。
-- `nephilim.jp` の Redirect Rules は `/` だけを 301 する。`releases.*.json` / `*.nupkg` / `*-Setup.exe` は転送せず R2 が配信を続ける。
-- 配信先ホストは `lhamiel.kagayoi.com`（`wrangler.toml` の routes はコメントアウト状態）。旧 `lhamiel.nephilim.jp` を参照する記述が残っていないか、変更時に確認する。
+- **旧ドメイン `nephilim.jp` は 2026-12-06 に Cloudflare から削除済み**。旧ホストの配信（更新・ダウンロード・301）は終了した。
+- 旧ホストの Worker route / custom domain も、ゾーンごと無くなっている。
+- 現行の配信先ホストは `lhamiel.kagayoi.com`（`wrangler.toml` の routes はコメントアウト状態）。旧 `lhamiel.nephilim.jp` を参照する記述が残っていないか、変更時に確認する。
